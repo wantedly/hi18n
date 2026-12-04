@@ -24,10 +24,10 @@ jobs:
     environment: publish
     steps:
       - name: Checkout Repo
-        uses: actions/checkout@v5
+        uses: actions/checkout@v5.1.0
 
       - name: Setup Node.js
-        uses: actions/setup-node@v5
+        uses: actions/setup-node@v5.0.0
         with:
           node-version: 22.x
 
@@ -42,7 +42,7 @@ jobs:
 
       - name: Create Release Pull Request or prepare publish
         id: changesets
-        uses: changesets/action@v1
+        uses: changesets/action@v1.9.0
         with:
           publish: yarn changeset publish
         env:
